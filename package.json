@@ -9,7 +9,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^4.22.2",
     "kafkajs": "^2.2.4",
     "pg": "^8.11.3",
     "winston": "^3.11.0",
